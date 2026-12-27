@@ -1,46 +1,44 @@
-## Hi there 👋, I am Nguyễn Đôn Đức, so called Edward!
+# Nguyễn Đôn Đức · Edward Nguyen
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=edward1503&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+**Python Developer | AI Automation, RAG & Data Engineering**
 
-<h3 align="center"> 📞 Connect with me!</h3>
+I turn recurring spreadsheet work into reusable Python scripts and build search tools that show which documents support an answer. I’m a research assistant at VinUniversity’s Center for AI Research and an MSc Computer Science student there.
 
-<p align="center">
-  <a href="https://linkedin.com/in/edward1503">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  
-  <a href="https://twitter.com/@cNguyn85772453">
-    <img src="https://img.shields.io/badge/X-000000.svg?&style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  
-  <a href="https://facebook.com/ngdduc000">
-    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?&style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  
-  <a href="https://huggingface.co/edward1503">
-    <img src="https://img.shields.io/badge/Hugging%20Face-%23FFCC00.svg?&style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  </a>
-</p>
+[Portfolio](https://edward1503.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/edward1503/) · [Hugging Face](https://huggingface.co/edward1503) · Ho Chi Minh City, Vietnam (UTC+7)
 
-### 🌱 About Me
+## Selected work
 
-- 🏫 **Background:** Fresher graduated Data Science, focusing on **Data Science and AI applications**.
-- 🎯 **Goal:** Applying Machine Learning and Deep Learning into practical problems.
+| Project | What I worked on |
+| --- | --- |
+| [Document search across 5.23M documents](https://github.com/edward1503/vdt-meeting-search) | I tested whether a search engine could find **all** the pages needed for a multi-step question. [See the benchmark below](#how-i-evaluate-search). |
+| [VLearn · AI tutoring](https://github.com/edward1503/vlearn-adaptive) | As full-stack and DevOps lead, I worked on learner and admin interfaces, authentication, deployment and monitoring. Our team’s platform was used in the AI20K training program. |
+| [AWS air quality pipeline](https://github.com/edward1503/Data-Science-AI-Engineering-Personal-Projects/tree/main/AWS%20Data%20Pipeline) | I combined CSV files and live readings. Checks for missing, stale or out-of-range data stop a bad batch before it reaches city reports. |
+| [Cyclistic · bike-share analysis](https://github.com/edward1503/Cyclistic-Bike-Share-Data-Analysis) | I cleaned trip records and compared casual riders with members to identify when a membership campaign could reach leisure riders. |
+| [Explainable credit risk](https://github.com/edward1503/xAI-credit-risk) | Our team used SHAP and LIME to explore which features influenced credit risk predictions. |
+| [Portfolio website](https://github.com/edward1503/portfolio) | I built a Next.js site where readers can inspect the interfaces, architecture and results behind these projects. |
 
-### 🛠️ Skills & Tools
-- 🐍 **Programming in Python**
-- 📊 **Machine Learning & Deep Learning:** Scikit-learn, PyTorch  
-- ⚙️ **MLOps:** Docker, FastAPI, 
-- 🔄 **Version Control:** Git, DVC  
-- ☁️ **Cloud & Big Data:** AWS, GCP, PySpark, Databricks. 
+## How I evaluate search
 
-<div align="center">
-<h2>⚡ Github Contributions</h2>
-<!-- 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=edward1503&cache_bust=1)](https://streak-stats.demolab.com/?user=edward1503) -->
+A relevant page can still leave half a question unanswered. On **7,405 HotpotQA test questions**, I measured how often the top ten results included every supporting document. Expanding the search with titles and entities improved coverage by **8.33 percentage points**. The trade-off was slower retrieval, with p95 latency rising from 0.76 to 1.60 seconds.
 
-<img src="https://raw.githubusercontent.com/edward1503/edward1503/output/github-contribution-grid-snake.svg" alt="Snake animation" width="2000"/>
-</div>
+[![Full-support Recall at 10 rose from 51.75% to 60.08% on HotpotQA](https://raw.githubusercontent.com/edward1503/portfolio/6e9fcee33fa1fcf5e056756f055c331a0bf817c0/public/projects/retrieval-benchmark.png)](https://github.com/edward1503/vdt-meeting-search/tree/main/evaluation/results/hotpotqa_full/test_full)
 
+## Working together
+
+I take on part-time projects in Python automation, data cleanup, FastAPI integrations and document search. For a first conversation, [message me on LinkedIn](https://www.linkedin.com/in/edward1503/) with an example of the input, the output you need and how you’ll check it. Please leave out credentials and private data.
+
+<details>
+<summary>Research and technical background</summary>
+
+- **Research** · First author of a [Springer paper on financial time series forecasting](https://doi.org/10.1007/978-3-032-03751-0_8).
+- **Data and infrastructure** · Python, SQL, PostgreSQL, AWS Glue, Athena, Docker and GitHub Actions.
+- **Search and applications** · Elasticsearch, LangGraph, PyTorch, FastAPI, Redis and React.
+
+</details>
+
+<details>
+<summary>GitHub contributions</summary>
+
+![Contribution graph](https://raw.githubusercontent.com/edward1503/edward1503/output/github-contribution-grid-snake.svg)
+
+</details>
